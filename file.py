@@ -1,0 +1,310 @@
+# import pyjokes
+# joke=pyjokes.get_joke()
+# # print("Printing Jokes: ")
+# # This prints a joke
+# print(joke)
+
+# # This is
+# # # a multiline 
+# # # comment
+# print("""Twinkle, twinkle, little star,
+# How I wonder what you are!
+# Up above the world so high,
+# Like a diamond in the sky.
+
+# When the blazing sun is gone,
+# When he nothing shines upon,
+# Then you show your little light,
+# Twinkle, twinkle, all the night.
+
+# Then the traveler in the dark
+# Thanks you for your tiny spark,
+# How could he see where to go,
+# If you did not twinkle so?
+
+# In the dark blue sky you keep,
+# Often through my curtains peep
+# For you never shut your eye,
+# Till the sun is in the sky.
+
+# As your bright and tiny spark
+# Lights the traveler in the dark,
+# Though I know not what you are,
+# Twinkle, twinkle, little star.""")
+# import numpy
+# arr=numpy.array([1,2,3,4,])
+# print(arr)
+#importing os module
+# import os
+# #path of the directory
+# directory_path = "."
+# #list of all the contents of a directory
+# contents=os.listdir(directory_path)
+# #printing the contents of the directory
+# print(contents)
+
+#python program to add two numbers
+# a = 2
+# b = 4
+# sum = a + b
+# print(sum)
+ 
+#python program to find the remainder
+# a = 7
+# b = 2
+# rem = a % b 
+# print(rem)
+
+# a = input()
+# print(type(a))
+
+# a = 34
+# b = 80
+# print(a > b)
+#program for finding the average of two numbers
+# num1=int(input("a = "))
+# num2=int(input("b= "))
+# sum =num1 + num2 
+# avg=sum/2 This is a comment 
+# print(int(avg)) This is a comment 
+# n = int(input("Enter the number: ")) This is a comment 
+# square= n * n 
+# # print(square) This is a comment 
+# a = 3 - 2
+# b = 4
+# b +=3 #b = b +3  
+# print(b)
+# print(a+b)
+# print(a-b)
+# print(a*b)
+# a =1 
+# b = 2 
+# c = 99
+# e = "harry"
+# print(a+b)
+# a =6 # a is a integer
+# b = 5.88 #b is a floating point number
+# c = False #c is a booolean variable
+# d = None #d is a None type variable
+#airthemetic opeartor
+# a = 6 
+# b =7
+# c = a +b 
+# print(c)
+# a = 4-2 
+# print(a)
+# b = 6
+# # b+=3
+# b-=3
+# print(b)
+# #comparison operators 
+# d = 5==7
+# print(d)
+# #logical operators 
+# e = True or False
+# print(e)
+
+# #Truth table of or 
+# print("Truth table of or opeartor:")
+# print("True or False is " ,True or False)
+# print("False or True is ", False or True)
+# print("True or True is ", True or True)
+# print("False or False is ", False or False)
+# #Truth table of and 
+# print("\nTruth table of and opeartor:")
+# print("True and True is ", True and True)
+# print("False and True is ", False and True)
+# print("True and False is ", True and False)
+# print("False and False is ", False and Fal
+# print(not(True))
+# a = "56.9"
+# b = float(a)
+# t = type(b)
+# print(t)
+# print(b)
+# a = int(input("Enter number1: "))
+# b = int(input("Enter number2: "))
+# print("Number a is: ",a)
+# print("Number b is: ",b)
+# print("Number sum is: ",a+b)
+# a=10
+# b =9
+# print("Remainder when a is divided by b:", a %b )
+# a = input("Enter the value of a: ")
+# print(type(a))
+# a = int(input("Enter the number 1 : "))
+# b = int(input("Enter the number 2 : "))
+# print("Number a is greater then b:",a>b)
+# a = int(input("Enter the number1: "))
+# b = int(input("Enter the number2: "))
+# print("Average of a and b is:",(a+b)/2)
+# num=int(input("Enter the number:")) 
+# print("The square of the number is:",num*num)
+# print("The square of the number is:",num**2)
+name = "rhythm"
+# shortname=name[0:3] #string slicing
+# print(shortname)
+# firstcharacter=name[0]
+# print(firstcharacter)
+# print(name[-6:-3])
+# print(name[0:3])
+# print(name[:3])
+# print(name[1:])
+# print(name[1:6])
+# print(len(name))
+# print(name.endswith("m"))
+# print(name.startswith("r"))
+# print(name.capitalize())
+
+
+# letter = '''
+# Dear <|Name|>,
+# You are selected!
+# <|Date|>
+# '''
+
+# string ="I am  learning python from Codewithharry"
+# print(string)
+# print(string.find("  "))
+# print(string.replace("  "," "))
+
+# a = 'Rhythm is a good boy \nbut not a bad \'boy\''
+# print(a)
+# print(letter.replace("<|Name|>","Rhythm").replace("<|Date|>","8 Dec 2026"))
+# letter = "Dear Harry, \nthis python course is nice. \nThanks!"
+# print(letter)
+# list = ["Rhythm",234,678.9,"Grapes",False]
+# list[0]="grapes"
+# print(list)
+# print(list[0])
+# print(list[0:4])
+# list.append("john")
+# print(list)
+# num_list=[12,2,4,78,21,6]
+# num_list.sort()
+# print(num_list)
+# num_list.reverse()
+# print(num_list)
+# num_list.insert(2,9)
+# print(num_list)
+# value=num_list.pop(3)
+# print(num_list)
+# print(value)
+
+
+
+# a = (345,567,"Harry",567.89,False,67)
+# print(a)
+# print(type(a))
+# print(len(a))
+# no=a.count("Harry")
+# print(no)
+# i=a.index("Harry")
+# print(i)
+# fruits=[]
+# f1 = input("Enter Fruit name: ")
+# fruits.append(f1)
+# f2 = input("Enter Fruit name: ")
+# fruits.append(f2)
+# f3 = input("Enter Fruit name: ")
+# fruits.append(f3)
+# f4= input("Enter Fruit name: ")
+# fruits.append(f4)
+# f5 = input("Enter Fruit name: ")
+# fruits.append(f5)
+# f6 = input("Enter Fruit name: ")
+# fruits.append(f6)
+# f7 = input("Enter Fruit name: ")
+# fruits.append(f7)
+# f8 = input("Enter Fruit name: ")
+# fruits.append(f8)
+# f9 = input("Enter Fruit name: ")
+# fruits.append(f9)
+
+# print(fruits)
+# marks=[]
+# m1=int(input("Enter marks of student: "))
+# marks.append(m1)
+# m2=int(input("Enter marks of student: "))
+# marks.append(m2)
+# m3=int(input("Enter marks of student: "))
+# marks.append(m3)
+# m4=int(input("Enter marks of student: "))
+# marks.append(m4)
+# m5=int(input("Enter marks of student: "))
+# marks.append(m5)
+# m6=int(input("Enter marks of student: "))
+# marks.append(m6)
+# marks.sort()
+# a = (89,90,"Rhythm",67.8)
+# print(type(a))
+# list(a)
+# print(type(a))
+
+# a[1]=99
+# num=[22,11,99,88]
+# print(sum(num))
+# a = (7, 0, 8, 0, 0, 9)
+# print(a.count(0))
+# dict={
+#     "sev":"Apple",
+#     "Aam":"Mango",
+#     "Laopatgamni":"Train",
+#     "Santra":"orange"
+# }
+# word=input("Enter the Hindi word to know its meaning in English: ")
+# meaning=dict[word]
+# print(f"The meaning of {word} in English is {meaning}")
+
+# num=set()
+# number=int(input("Enter the number: "))
+# num.add(number)
+# number=int(input("Enter the number: "))
+# num.add(number)
+# number=int(input("Enter the number: "))
+# num.add(number)
+# number=int(input("Enter the number: "))
+# num.add(number)
+# number=int(input("Enter the number: "))
+# num.add(number)
+# number=int(input("Enter the number: "))
+# num.add(number)
+# number=int(input("Enter the number: "))
+# num.add(number)
+# number=int(input("Enter the number: "))
+# num.add(number)
+# print(num)
+# set = {18,"18"}
+# print(type(set))
+# print(set)
+# s=set()
+# s.add(20)
+# s.add(20.0)
+# s.add("20")
+# print(s)
+# print(len(s))
+# s={}
+# print(type(s))
+# dict={}
+# name=input("Enter friend name: ")
+# language=input("Enter your favourite language: ")
+# dict.update({name:language})
+# name=input("Enter friend name: ")
+# language=input("Enter your favourite language: ")
+# dict.update({name:language})
+# name=input("Enter friend name: ")
+# language=input("Enter your favourite language: ")
+# dict.update({name:language})
+# name=input("Enter friend name: ")
+# language=input("Enter your favourite language: ")
+# dict.update({name:language})
+# print(dict)
+# s={8, 7, "Harry", [1,2]}
+# s[3][0]=9
+
+
+
+
+
+
+
