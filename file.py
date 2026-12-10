@@ -301,9 +301,70 @@ name = "rhythm"
 # print(dict)
 # s={8, 7, "Harry", [1,2]}
 # s[3][0]=9
-print("Rhythm")
+# print("Rhythm")
+# age=int(input("Enter your age: "))
+# if age >=18:
+#     print("Yes")
+# else:
+#     print("No")
+# num1=int(input("Enter the first number"))
+# num2=int(input("Enter the second number"))
+# num3=int(input("Enter the third number"))
+# num4=int(input("Enter the fourth number"))
+# if num1 > num2 and num1 > num3 and num1 > num4:
+#     print(f"{num1} is the greatest number.")
+# elif num2> num1 and num2 > num3 and num2 > num4:
+#     print(f"{num2} is the greatest number")    
+# elif num3> num1 and num3 > num2 and num3 > num4:
+#     print(f"{num3} is the greatest number")  
+# else:
+# #     print(f"{num4} is the greatest number")
+# sub1=int(input("Enter the marks of subject1:"))
+# sub2=int(input("Enter the marks of subject1:"))
+# sub3=int(input("Enter the marks of subject1:"))
+# total=((sub1+sub2+sub3)/3)*100
+# if total >=40:
+#     if sub1 >= 33:
+#         if sub2>=33:
+#            if sub3>=33:
+#                 print("Student is passed")
 
+#             else:
+#                 print("Student is failed")        
+#         else:
+#               print("Student is failed")
+    
+#     else:
+#         print("Student is failed")
+# else:
+#     print("Student is failed")                
+# message = '''Make a lot of
+# money”, “buy now”, “subscribe this”, “click this'''
+# print(message.find("Make a lot of money"))
 
+# names=["Rhythm","Amit","Alex","Alex"]
+# name=input("Enter the name you want to check: ")
+# print(names.index(name))
+# username=input("Enter username: ")
+# if len(username)>=10:
+#     print("Username has greater than or equal to 10 characters")
+
+# else:
+#     print("Username has less than 10 characters")
+marks=int(input("Enter marks:"))
+if marks >=90:
+    grade = "Ex"
+elif marks >= 80:
+    grade = "A"
+elif marks >=70:
+    grade = "B"    
+elif marks>=60:
+    grade="C"
+elif marks>=50:
+    grade="D"
+else:
+    grade="F"
+print(f"Grade of student is {grade}")
 
 
 
