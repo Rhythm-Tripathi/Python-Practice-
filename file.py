@@ -404,6 +404,49 @@ name = "rhythm"
 # while i < 10:
 #     print(i)
 #     i+=1
+# num=int(input("Enter the number: "))
+# for i in range(1,11):
+#     a = num * i
+#     print(a)
+# """
+# 5 * 1 = 5
+# 5 * 2 = 10
+# 5 * 3 = 15
+# 5 * 4 = 20
+# 5 * 5 = 25
+# """
+# l = ["Harry", "Rahul"]
+# new_list=[]
+# for item in l:
+#     if item[0]=="S":
+#         new_list.append(item)
+#     else:
+#         pass    
+# for name in new_list:
+#     print(f"Welcome {name}")
+
+# num=int(input("Enter the number: "))
+# i=1
+# while i <=10:
+#     a=num*i
+#     print(a)
+#     i+=1
+num=int(input("Enter the number: "))
+if num ==0 or num==1 or num<0:
+    print(f"{num} is not a prime number")
+elif     
+'''
+
+2, 3, 5, 7
+
+
+
+'''
+
+
+
+
+
 
 
 
