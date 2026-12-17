@@ -431,10 +431,10 @@ name = "rhythm"
 #     a=num*i
 #     print(a)
 #     i+=1
-num=int(input("Enter the number: "))
-if num ==0 or num==1 or num<0:
-    print(f"{num} is not a prime number")
-elif     
+# num=int(input("Enter the number: "))
+# if num ==0 or num==1 or num<0:
+#     print(f"{num} is not a prime number")
+# elif     
 '''
 
 2, 3, 5, 7
@@ -442,6 +442,50 @@ elif
 
 
 '''
+'''
+1+ 2+3+4+5+6+7
+'''
+# n=int(input("Enter the number of first n natural numbers: "))
+# sum=0
+# i=1
+# while i <=n: #i=5 1 
+#     sum+=i
+#     i+=1
+
+# print(f"Sum of fisrt {n} natural numbers is: {sum}")
+'''
+0!=1
+1!=1 
+2! = 2 *1 
+3!=3*2*1
+4!=4*3*2*1
+5!=5*4*3*2*1
+'''
+# # n=3, 3!=3*2*1
+# n=int(input("Enter number:"))
+# factorial=1
+# # if n ==1 or n ==0:
+# #     print(f"factorial of {n}=",1)
+# # else:
+    
+# for i in range(1,n+1):
+#         factorial*=i # 1, 2, 3
+        
+# print(f"Factorial of {n} =",factorial)
+'''
+*
+***
+*****
+'''
+n=3
+for i in range(1,n+3,2):
+    for j in range(i):
+        print("*")
+        
+
+
+
+
 
 
 
