@@ -477,18 +477,49 @@ name = "rhythm"
 ***
 *****
 '''
-n=3
-for i in range(1,n+3,2):
-    for j in range(i):
-        print("*")
-        
+# n=3
+# for i in range(1,n+3,2):
+#     for j in range(i):
+#         print("*")
+# 20, 18,16,14,12, 10, 8,6,4,2
+# num=int(input("Enter the number: "))
+# for i in range(10,0,-1):
+#     a =num *i
+#     print(a)
+# def greet():
+#     print("Good day")
 
+# func()
+# func()
+# func()
+# func()
+# func()
+# func()
+# func()
+# func()
+# def avg():
+#    a =int(input("Enter number: "))
+#    b=int(input("Enter number: "))   
+#    c =int(input("Enter number: "))
 
+#    avg=(a+b+c)/3
+#    print("Average=",avg)
 
+# avg()
+# print("Thank you")
+# avg()
+# print("Thank you")
+# avg()
+# print("Thank you")
 
+def func(name,ending):
+    print("Welcome,"+name)
+    print(ending)
+    return "End"
+    
 
-
-
+a=func("Rhythm","Thank you")    
+print(a)
 
 
 
