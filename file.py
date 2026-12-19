@@ -512,17 +512,19 @@ name = "rhythm"
 # avg()
 # print("Thank you")
 
-def func(name,ending):
-    print("Welcome,"+name)
-    print(ending)
-    return "End"
+# def factorial(n):
+#     if (n==1 or n==0):
+#         return 1
+#     return n*factorial(n-1)
+
+# n=int(input("Enter number: "))
+# print(f"The factorial of {n} = {factorial(n)}")
+
+
+#Program for converting celcius to fahrenheit
+def convert():
+    tempc=float(input("Enter temperature:"))
+    tempf=(tempc*1.8)+32
+    print(f"{tempc} celcius = {tempf:.2f} fahrenheit")
     
-
-a=func("Rhythm","Thank you")    
-print(a)
-
-
-
-
-
-
+convert()
