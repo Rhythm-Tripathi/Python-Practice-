@@ -522,9 +522,32 @@ name = "rhythm"
 
 
 #Program for converting celcius to fahrenheit
-def convert():
-    tempc=float(input("Enter temperature:"))
-    tempf=(tempc*1.8)+32
-    print(f"{tempc} celcius = {tempf:.2f} fahrenheit")
+# def convert():
+#     tempc=float(input("Enter temperature:"))
+#     tempf=(tempc*1.8)+32
+#     print(f"{tempc} celcius = {tempf:.2f} fahrenheit")
     
-convert()
+# convert()
+# multiplication table of a number using for loop
+# num = int(input("Enter number:"))
+# for i in range(1,11):
+#     print(num*i)
+#     i+=1
+
+l =["Soham", "Sachin", "Alec", "John","Sahil"]
+for i in range(0,len(l)):
+    if l[i].startswith("S"):
+        print(f"Welcome {l[i]}")
+        i+=1
+    else:
+        continue    
+
+
+
+
+
+
+
+
+
+
