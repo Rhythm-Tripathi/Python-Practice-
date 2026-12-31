@@ -534,13 +534,39 @@ name = "rhythm"
 #     print(num*i)
 #     i+=1
 
-l =["Soham", "Sachin", "Alec", "John","Sahil"]
-for i in range(0,len(l)):
-    if l[i].startswith("S"):
-        print(f"Welcome {l[i]}")
-        i+=1
-    else:
-        continue    
+# l =["Soham", "Sachin", "Alec", "John","Sahil"]
+# for i in range(0,len(l)):
+#     if l[i].startswith("S"):
+#         print(f"Welcome {l[i]}")
+#         i+=1
+#     else:
+#         continue    
+
+# Multiplication table by using while loop
+num=int(input("Enter Number: "))
+i=1
+while i<=10:
+
+    print( num *i)
+    i+=1
+
+#program to check that a number is prime or not
+num=int(input("Enter nunber: "))
+if (num==1 or num<=1):
+    print("Entered number is not prime")
+
+else:
+    c=2
+    while c < num:
+        if num % c==0:
+            break
+        else:
+            
+
+print("Entered number is prime")
+
+
+
 
 
 
